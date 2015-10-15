@@ -10,7 +10,7 @@
 
 
 ## 게임 컨셉
-[컨셉 설명서](1)
+[컨셉 설명서](https://github.com/kimsin3003/X10/wiki/%EA%B2%8C%EC%9E%84-%EC%BB%A8%EC%85%89)
 
 ## Rules
 월 11시 ~ 1시 반드시 모임!  
