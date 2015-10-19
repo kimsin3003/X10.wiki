@@ -50,7 +50,7 @@
 식사(3인) 1회 쏘기 : 벌점 3점 차감  
   
 ## 학습내용
-[스터디 계획](https://github.com/kimsin3003/X10/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B3%84%ED%9A%8D---cocos)  
+[스터디 계획](https://github.com/kimsin3003/X10/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B3%84%ED%9A%8D)  
 C++ 초중급  
 [Cocos2d-x](https://github.com/kimsin3003/X10/wiki/Cocos2d-x-%EC%8A%A4%ED%84%B0%EB%94%94)  
 게임 콘텐츠 로직 (FSM 등)
