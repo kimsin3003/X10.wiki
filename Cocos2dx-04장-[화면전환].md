@@ -46,7 +46,7 @@
 	}
 
 ##2. 화면전환
- 화면 전환에는 두가지 방법이 있습니다. 
+ 화면 전환에는 두가지 방법이 있습니다.   
 1. pushScene, popScene  
 2. replaceScene  
 
