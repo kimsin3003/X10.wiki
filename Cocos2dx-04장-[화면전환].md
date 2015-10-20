@@ -51,3 +51,46 @@
 2. replaceScene  
 
 하나씩 살펴봅시다.  
+
+
+4.2.1. replaceScene
+4.2.2. pushScene, popScene
+
+4.2.1. replaceScene 
+특징: 
+새로운 화면을 생성해서 화면을 전환한다.
+이때 이전의 화면 클래스는 메모리에서 해제된다.
+
+-> 사용하지 않는 화면을 메모리에서 해제하기 때문에
+메모리 효율성이 좋다. 하지만 직전 화면 상태가 유지되지 않고
+새롭게 생성된 상태로 보여진다.
+
+사용방법:
+Dircector::getIntance()->replaceScene(<전환할 Scene>);
+
+예제
+[CreditScene.h]
+
+class CreditScene : publicj LayerColor
+{
+public:
+	static Scene* createScene();
+	
+	virtual bool init();
+	CREATE_FUNC(CreditScene);
+	
+	void changeScene(Ref *sender);
+};
+
+[CreditScene.cpp]
+
+Scene* CreditScene::createScene()
+{
+	auto scene = Scene::create();
+
+	auto layer = CreditScene::create();
+	
+	scene->addChild(layer);
+
+	return scene;
+}
