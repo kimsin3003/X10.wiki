@@ -53,11 +53,11 @@
 하나씩 살펴봅시다.  
 
 
-4.2.1. replaceScene
-4.2.2. pushScene, popScene
+4.2.1. replaceScene  
+4.2.2. pushScene, popScene  
 
-4.2.1. replaceScene 
-특징: 
+4.2.1. replaceScene  
+특징:   
 새로운 화면을 생성해서 화면을 전환한다.
 이때 이전의 화면 클래스는 메모리에서 해제된다.
 
