@@ -1,10 +1,10 @@
 ##1. 새로운 화면 생성
 `
 //h 파일
-#ifndef __MENU_SCENE_H__
-#define __MENU_SCENE_H__
+\#ifndef __MENU_SCENE_H__
+\#define __MENU_SCENE_H__
 
-#include "cocos2d.h"
+\#include "cocos2d.h"
 
 USING_NS_CC;
 
@@ -18,10 +18,10 @@ public:
 	
 	CREATE_FUNC(MenuScene);//create함수를 사용할 수 있게 해주는 매크로
 };
-#endif
+\#endif
 
 //cpp파일
-#include "MenuScene.h"
+\#include "MenuScene.h"
 
 Scene* createScene(){
 	auto scene = Scene::create(); //씬을 생성한 후
