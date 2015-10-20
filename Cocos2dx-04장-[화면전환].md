@@ -68,7 +68,7 @@
 사용방법:
 Dircector::getIntance()->replaceScene(<전환할 Scene>);
 
-예제
+예제  
 [CreditScene.h]
 
 	class CreditScene : publicj LayerColor
