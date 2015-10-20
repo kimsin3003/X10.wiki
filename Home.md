@@ -47,8 +47,11 @@
 이 외에 더 필요한 규정이 있으면 즉시 다수결로 제정 및 수정 한다.  
 
 ## 주별 스터디 내용
+[1주차 스터디](https://github.com/kimsin3003/X10/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+[2주차 스터디](https://github.com/kimsin3003/X10/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+[3주차 스터디](https://github.com/kimsin3003/X10/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 
-### 벌점규정
+## 벌점규정
 식사(3인) 1회 쏘기 : 벌점 3점 차감  
   
 ## 학습내용
