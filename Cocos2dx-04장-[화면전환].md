@@ -1,9 +1,11 @@
 ##1. 새로운 화면 생성  
   
 `	
-//h 파일
+
+	//h 파일
 	#ifndef __MENU_SCENE_H__
 	#define __MENU_SCENE_H__	
+	
 	#include "cocos2d.h"
 
 	USING_NS_CC;
