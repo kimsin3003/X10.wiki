@@ -71,26 +71,26 @@ Dircector::getIntance()->replaceScene(<전환할 Scene>);
 예제
 [CreditScene.h]
 
-class CreditScene : publicj LayerColor
-{
-public:
-	static Scene* createScene();
-	
-	virtual bool init();
-	CREATE_FUNC(CreditScene);
-	
-	void changeScene(Ref *sender);
-};
+	class CreditScene : publicj LayerColor
+	{
+	public:
+		static Scene* createScene();
+		
+		virtual bool init();
+		CREATE_FUNC(CreditScene);
+		
+		void changeScene(Ref *sender);
+	};
 
 [CreditScene.cpp]
 
-Scene* CreditScene::createScene()
-{
-	auto scene = Scene::create();
+	Scene* CreditScene::createScene()
+	{
+		auto scene = Scene::create();
 
-	auto layer = CreditScene::create();
+		auto layer = CreditScene::create();
 	
-	scene->addChild(layer);
+		scene->addChild(layer);
 
-	return scene;
-}
+		return scene;
+	}
