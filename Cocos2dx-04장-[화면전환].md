@@ -1,42 +1,42 @@
 ##1. 새로운 화면 생성
 `
-//h 파일
-\#ifndef __MENU_SCENE_H__
-\#define __MENU_SCENE_H__
+	//h 파일
+	\#ifndef __MENU_SCENE_H__
+	\#define __MENU_SCENE_H__
 
-\#include "cocos2d.h"
+	\#include "cocos2d.h"
 
-USING_NS_CC;
+	USING_NS_CC;
 
-class MenuScene : public Layer
-{
-public:
+	class MenuScene : public Layer
+	{
+	public:
 
-	static Scene* createScene();
+		static Scene* createScene();
 
-	virtual bool init();
+		virtual bool init();
 	
-	CREATE_FUNC(MenuScene);//create함수를 사용할 수 있게 해주는 매크로
-};
-\#endif
+		CREATE_FUNC(MenuScene);//create함수를 사용할 수 있게 해주는 매크로
+	};
+	\#endif
 
-//cpp파일
-\#include "MenuScene.h"
+	//cpp파일
+	\#include "MenuScene.h"
 
-Scene* createScene(){
-	auto scene = Scene::create(); //씬을 생성한 후
-	auto layer = MenuScene::create(); //메뉴처럼 보일 레이어를 생성한다.
-	scene->addChild(layer); //씬에 레이어를 추가.
+	Scene* createScene(){
+		auto scene = Scene::create(); //씬을 생성한 후
+		auto layer = MenuScene::create(); //메뉴처럼 보일 레이어를 생성한다.
+		scene->addChild(layer); //씬에 레이어를 추가.
 
-	return scene;
-}
+		return scene;
+	}
 
-bool MenuScene::init()
-{
-	if(!Layer::init())
-		return false;
+	bool MenuScene::init()
+	{
+		if(!Layer::init())
+			return false;
 
-	//여기에 씬 생성 후 초기화 수행 코드를 넣는다.
-	
-	return true;
-}`
+		//여기에 씬 생성 후 초기화 수행 코드를 넣는다.
+		
+		return true;
+		}`
