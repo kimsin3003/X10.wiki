@@ -1,6 +1,4 @@
 ##1. 새로운 화면 생성  
-  
-`	
 
 	//h 파일
 	#ifndef __MENU_SCENE_H__
