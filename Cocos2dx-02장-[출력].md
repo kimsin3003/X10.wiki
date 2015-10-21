@@ -2,7 +2,7 @@
 
 ###좌표계  
 일반적인 좌표계            cocos2d 좌표계  
-![](http://pds22.egloos.com/pds/201207/03/22/c0128122_4ff252fd5e1a0.png)  
+![](http://pds22.egloos.com/pds/201207/03/22/c0128122_4ff252fd5e1a0.png)
 ![](http://pds22.egloos.com/pds/201207/03/22/c0128122_4ff253918d365.png)  
 (0,0)이 왼쪽 아래에 있다.
   
