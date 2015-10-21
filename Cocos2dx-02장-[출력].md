@@ -20,9 +20,9 @@ bool HelloWorld::init()
 	if(!Layer::int()){
 		return false;
 	}
-	auto spr = Strprite::create("Icon57.png");
-	spr->setAnchorPopint(Point(0.5,0.5));
-	spr->setPosition(Point(100,100));
+	auto spr = Strprite::create("Icon57.png");//스프라이트 생성
+	spr->setAnchorPopint(Point(0.5,0.5));//앵커포인트 설정
+	spr->setPosition(Point(100,100));//위치 설정
 	this->addChild(spr);
 
 	return true;
