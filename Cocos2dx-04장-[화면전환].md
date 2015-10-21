@@ -1,3 +1,5 @@
+- [테스트 코드](https://github.com/kimsin3003/X10/tree/master/study/cocos2d%20%EC%8A%A4%ED%84%B0%EB%94%94/week1)
+
 ##0. 화면을 전환하려면?  
 -> 새로운(Scene)생성  + Scene에 레이어 및 각종 넣을것들 추가  
 -> Scene전환  
