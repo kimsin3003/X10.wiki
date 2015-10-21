@@ -92,7 +92,32 @@ auto action = MoveBy(3.0, Point(300, 300));
 auto finite_repeat_action = Repeat::create(action, 3);  
 auto forever_repeat_action = ForeverRepeat::create(action);  
    
-6. 이즈 액션(Ease Action)    
-   
+6. 이즈 액션(Ease Action) : 특정한 가속도를 주어서 실행한다.  
+In, Out, InOut 액션 : 속도를 빠르게 해준다.
+In: 앞부분에 가속도가 적용된다.  
+Out: 뒷부분에 가속도가 적용된다.  
+InOut: 앞부분과 뒷부분에 가속도가 적용된다.  
+  
+EaseIn, EaeOut, EaseInOut 액션 : 속도를 느리게 해준다.   
+EaseIn : 앞부분에서 느리고 뒷부분으로 갈수록 빠르게 변화한다.  
+EaseOut : 앞부분에서 빠르고 뒷부분으로 갈수록 느리게 변화한다.  
+EaseInOut : 앞부분에서는 느리게 했다가 중간 부분에서 가장 빠르고 다시 뒷부분에 갈수록 느리게 변화한다.  
+    
+매개변수: 실행할 액션, 가속도  
+사용: auto EaseIn::create(action, 3.0);  
+ 
+EaseSineIn EaseSineOut EaseSineInOut : 천천히 느려지는 부분과 빠르게 변화하는 부분의 차이가 적다.  
+  
+EaseExponentialIn, EaseExponentialOut, EaseExponentialInOut : 천천히 느려지는 부분과 빠르게 변화하는 부분의 차이가 크다.  
+  
+EaseElasticIn, EaseElasticOut, EaseElasticInOut : 고무줄처럼 튕기는 효과를 준다.  
+  
+EaseBounceIn, EaseBounceOut, EaseBounceInOut : 공이 튕기는 듯한 효과를 준다.  
+  
+EaseBackIn, EaseBackOut, EaseBackInOut : 뒤로 이동했다가 도착지점으로 이동한다.  
+
+매개변수: 실행할 액션  
+사용: auto EaseElasticIn::create(action);  
+     
 7. 콜 펑션 액션(Call Function Action)   
    
