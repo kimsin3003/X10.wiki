@@ -46,13 +46,48 @@ addChild(Node* child, int localZorder, int tag)
 tag는 부모에 붙어있는 자식에 특정 번호를 매기는 것이다. getChildByTag()메소드를 통해 부모에서 해당되는 자식의 객체를 받을 수도 있다.  
 
 
-###cocos2d 기본 메소드
+###이미지, 텍스트 객체 기본 메소드
 setScale(): 개채 확대,축소. float를 받으며, 1이상이면 확대, 1 이하이면 축소.  
 setRotation(), setRotationX(), setRotationY() : +값은 시계방향으로 회전. -값은 반시계방향 회전.  
 setFlippedX(), setFlippedY(): 반전 설정.  
 setOpacity(): 투명도 설정. (0~255)  
-serVisible(): 화면 출력 여부 설정. bool값을 받는다.  
+setVisible(): 화면 출력 여부 설정. bool값을 받는다.  
 
 ##3. 텍스트 출력
+텍스트를 출력하기 위해서는 Label 객체를 생성해야 한다.  
+라벨 역시 스프라이트처럼 텍스트와 텍스트의 위치, 앵커포인트 등의 정보를 함께 가지고 있다.  
+다음은 라벨의 종류이다.  
+
+###SystemFont
+내장 또는 설치한 ttf를 사용해서 글자를 화면에 출력한다.
+```c++
+auto label = Label::createWithSystemFont("Hello World", "나눔고딕",34);
+label.setPosition(Point(240,160));
+this.addChild(label);
+```
+
+###TTF
+내장된 ttf가 아닌 외부 ttf파일을 사용하고 싶을 때 사용.  
+해당 ttf파일을 Resources폴더에 추가한 뒤 사용하면 된다.  
+```c++
+auto label = Label::createWithSystemFont("Hello World", "nanumgothic.ttf",34);
+label.setPosition(Point(240,160));
+this.addChild(label);
+```
+
+###BMFont
+비트맵 이미지로 만든 .png파일과 폰트의 정보를 저장한 .fnt파일을 가지고 글자를 출력한다.  
+```c++
+auto label = Label::createWithBMFont("bitmapFontChinese.fnt", "Hello World");
+label.setPosition(Point(240,160));
+this.addChild(label);
+```
+fnt 파일과 png파일은 이름이 같게 Resourses폴더에 저장되어야한다.  
+폰트의 이미지가 비트맵 이미지로 지정되어있기 때문에 따로 폰트이 사이즈를 지정 할 수는 없다.  
+또한 한줄로만 표현이 가능하다. 띄어쓰기가 있는 경우에 한해 너비를 지정해서 줄 바꿈을 표현 할 수는 있다.  
+```c++
+auto label = Label::createWithBMFont("bitmapFontChinese.fnt", "Hello World", TextHAlignment::CENTER, 50); 
+```  
 
 ##4. 메뉴 버튼 생성
+
