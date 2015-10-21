@@ -19,16 +19,14 @@ BezierBy BezierTo
 매개변수: 시간, 베지어 인스턴스  
 사용:  
 
-
-2. BezierBy(To) 액션에 매개변수 전달  
-auto action = BezierBy(To)::create(3.0, bezierConfig);  
-
 1. 베지어 인스턴스 생성 및 멤버 설정  
 ccBezierConfig bezierConfig;  
 bezierConfig.controlPoint_1 = Point(200, 250);  
 bezierConfig.controlPoint_2 = Point(400, 150);  
-bezierConfig.endPosition = Point(450, 50);  
+bezierConfig.endPosition = Point(450, 50);    
 
+2. BezierBy(To) 액션에 매개변수 전달  
+auto action = BezierBy(To)::create(3.0, bezierConfig);  
 
 기능: 3초 동안 베지어 곡선을 그리며 베지어 인스턴스의 endPosition으로 이동한다.  
 
@@ -71,5 +69,6 @@ FadeTo : 지정된 시간 동안 지정한 투명도로 변경해준다. (ex aut
 TintBy/TintTo : 지정된 시간 동안 지정한 RGB 값으로 색상을 변경한다.  
 사용: auto action = TintBy(To)::create(3.0, 255, 0, 0);  
  
-
 ##3. 응용 액션 <br>  
+1.시퀀스 액션(Sequence Action)  
+2. 스폰 액션(Spawn Action)
