@@ -29,6 +29,9 @@ bool HelloWorld::init()
 }
 ```
   
+Strprite::create("Icon57.png", Rect(0,0,30,30))와 같이 쓰면,  
+이미지를 지정한 크기만큼만 출력되게 할 수도 있다.
+
 ##3. 텍스트 출력
 
 ##4. 메뉴 버튼 생성
