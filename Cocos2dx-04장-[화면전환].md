@@ -128,10 +128,10 @@ popScene() 지금 화면에 보이는 화면의 클래스를 메모리에서 해
 사용법은 replaceScene() 메소드와 비슷하다.
 
 CreditScene.cpp
-	void CreditScene::changeScene(Ref* sender)  
-	{  
-			Director::getInstance()->pushScene(CreditScene::createScene());  
-	}  
+		void CreditScene::changeScene(Ref* sender)  
+		{  
+				Director::getInstance()->pushScene(CreditScene::createScene());  
+		}  
 
 혹은
 
