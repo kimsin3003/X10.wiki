@@ -120,7 +120,7 @@ EaseBackIn, EaseBackOut, EaseBackInOut : 뒤로 이동했다가 도착지점으�
 매개변수: 실행할 액션  
 사용: auto EaseElasticIn::create(action);  
      
-7. 콜 펑션 액션(Call Function Action)     
+콜 펑션 액션(Call Function Action)     
 CallFunc: CC_CALLBACK_0()에 호출할 메소드와 타깃을 지정한다.    
 auto action = CallFunc::create(CC_CALLBACK_0(HelloWorld::setCallFunc, this));  
 
