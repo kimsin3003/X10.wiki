@@ -1,8 +1,8 @@
 - [테스트 코드](https://github.com/kimsin3003/X10/tree/master/study/cocos2d%20%EC%8A%A4%ED%84%B0%EB%94%94/week1)
 
 ##0. 화면을 전환하려면?  
--> Scene 생성    
--> Scene 전환  
+1. Scene 생성    
+2. Scene 전환  
   
 ##1. 새로운 화면 생성  
 
@@ -52,24 +52,19 @@
 붙인 씬을 반환한다.
 
 ##2. 화면전환
- 화면 전환에는 두가지 방법이 있습니다.   
+ 화면 전환에는 두 가지 방법이 있습니다.   
 1. pushScene, popScene  
 2. replaceScene  
 
 하나씩 살펴봅시다.  
 
-
-4.2.1. replaceScene  
-4.2.2. pushScene, popScene  
-
-4.2.1. replaceScene  
+1. replaceScene  
 특징:   
 새로운 화면을 생성해서 화면을 전환한다.
 이때 이전의 화면 클래스는 메모리에서 해제된다.
 
--> 사용하지 않는 화면을 메모리에서 해제하기 때문에
-메모리 효율성이 좋다. 하지만 직전 화면 상태가 유지되지 않고
-새롭게 생성된 상태로 보여진다.
+-> 사용하지 않는 화면을 메모리에서 해제하기 때문에 메모리 효율성이 좋다.  
+하지만 직전 화면 상태가 유지되지 않고 새롭게 생성된 상태로 보여진다.
 
 사용방법:
 Dircector::getIntance()->replaceScene(<전환할 Scene>);
@@ -123,9 +118,9 @@ Dircector::getIntance()->replaceScene(<전환할 Scene>);
 		Director::getInstance()->replaceScene(CreditScene::createScene());
 	}
 
-4.2.2. pushScene, popScene
+2. pushScene, popScene
 특징:
-스택구조로 화면을 전환한다.
+스택구조를 이용한 화면전환이다.
 pushScene(<전환할 Scene>) : 매개변수로 받은 Scene으로 전환한다. 이때 이전에 있었던 화면 클래스는 화면에서만 보이지 않을 뿐 메모리에서 해제되지는 않는다.
 popScene() 지금 화면에 보이는 화면의 클래스를 메모리에서 해제한다. 이때 이전에 있었던 화면 클래스가 보이는데 이전 상태가 그대로 유지된 채로 보여진다.
 
