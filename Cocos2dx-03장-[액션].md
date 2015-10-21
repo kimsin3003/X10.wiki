@@ -81,12 +81,12 @@ auto spawn_action = Spawn::create(act0, act1, NULL);
 3. 리버스 액션(Reverse Action) : 실행했던 액션을 반대로 실행시킨다.  
 auto action = MoveBy::create(3.0, Point(100, 100));  
 auto reverse_action = action->reverse();  
-\* \*By 액션에 적용해야 제대로 된 액션을 얻을 수 있다.  
+\* By 액션에 적용해야 제대로 된 액션을 얻을 수 있다.  
 
 4. 딜레이타임 액션(Delay Time Action) : 지정된 시간만큼 기다린다.  
 auto delay_action = DelayTime::create(3.0);  
 
-5. 유한반복(Repeat)액션/무한반복(RepeatForever)액션 : 지정된 액션을 지정된 횟수만큼 반복한다. 
+5. 유한반복(Repeat)액션/무한반복(RepeatForever)액션 : 지정된 액션을 지정된 횟수만큼 반복한다.   
 auto action = MoveBy(3.0, Point(300, 300));  
 auto finite_repeat_action = Repeat::create(action, 3);  
 auto forever_repeat_action = ForeverRepeat::create(action);  
