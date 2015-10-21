@@ -19,7 +19,11 @@
 
 
 ## milestone
-
+1주차  
+2주차  
+...  
+8주차  
+이후 마무리  
 
 ## 게임 컨셉
 [컨셉 설명서](https://github.com/kimsin3003/X10/wiki/%EA%B2%8C%EC%9E%84-%EC%BB%A8%EC%85%89)
