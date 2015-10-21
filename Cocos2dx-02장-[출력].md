@@ -17,16 +17,16 @@ cocos2d에서 이미지를 출력하려면 Sprite이미지 객체를 만들어�
 ```c++
 bool HelloWorld::init()  
 {
-	if(!Layer::int())
-{
-	return false;
-}
-auto spr = Strprite::create("Icon57.png");
-spr->setAnchorPopint(Point(0.5,0.5));
-spr->setPosition(Point(100,100));
-this->addChild(spr);
+	if(!Layer::int()){
+		return false;
+	}
+	auto spr = Strprite::create("Icon57.png");
+	spr->setAnchorPopint(Point(0.5,0.5));
+	spr->setPosition(Point(100,100));
+	this->addChild(spr);
 
-return true;
+	return true;
+}
 ```
   
 ##3. 텍스트 출력
