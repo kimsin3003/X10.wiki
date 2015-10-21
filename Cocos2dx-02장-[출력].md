@@ -12,11 +12,18 @@
 
 ##2. 이미지 출력
 
-cocos2d에서 이미지를 출력하려면 Sprite이미지 객체를 만들어서 사용해야한다. 스프라이트는 단순히 이미지를 말하는 것이 아니라, 이미지의 정보도 포함하고 있는 객체이다.
+`cocos2d에서 이미지를 출력하려면 Sprite이미지 객체를 만들어서 사용해야한다. 스프라이트는 단순히 이미지를 말하는 것이 아니라, 이미지의 정보도 포함하고 있는 객체이다.`
 
-bool HelloWorld::init()
-{
-
+`bool HelloWorld::init()`
+`{`
+  `if(!Layer::int())`
+`{`
+`return false;`
+`}`
+`suto spr =  Strprite::create(`
+`create("Icon57.png");`
+`Icon57,png`
+`}`
 
   
 ##3. 텍스트 출력
