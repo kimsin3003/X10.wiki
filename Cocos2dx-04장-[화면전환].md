@@ -1,8 +1,8 @@
 - [테스트 코드](https://github.com/kimsin3003/X10/tree/master/study/cocos2d%20%EC%8A%A4%ED%84%B0%EB%94%94/week1)
 
 ##0. 화면을 전환하려면?  
--> 새로운(Scene)생성  + Scene에 레이어 및 각종 넣을것들 추가  
--> Scene전환  
+-> Scene 생성    
+-> Scene 전환  
   
 ##1. 새로운 화면 생성  
 
@@ -100,3 +100,48 @@ Dircector::getIntance()->replaceScene(<전환할 Scene>);
 
 		return scene;
 	}
+
+	bool CreditScene::init()
+	{
+		if(!LayerColor::initWithColor(Color4B(0,0,255,255)))
+		{
+			return false;
+		}
+	
+		auto item = MenuItemFont::create("Credit Scene",
+		CC_CALLBACK_1(CreditScene::changeScene, this));
+	
+		auto menu = Menu::create(item, NULL);
+		menu->alignItemsHorizontally();
+		this->addChild(menu);	
+
+		return true;	
+	}
+
+	void CreditScene::changeScene(Ref* sender)
+	{
+		Director::getInstance()->replaceScene(CreditScene::createScene());
+	}
+
+4.2.2. pushScene, popScene
+특징:
+스택구조로 화면을 전환한다.
+pushScene(<전환할 Scene>) : 매개변수로 받은 Scene으로 전환한다. 이때 이전에 있었던 화면 클래스는 화면에서만 보이지 않을 뿐 메모리에서 해제되지는 않는다.
+popScene() 지금 화면에 보이는 화면의 클래스를 메모리에서 해제한다. 이때 이전에 있었던 화면 클래스가 보이는데 이전 상태가 그대로 유지된 채로 보여진다.
+
+예제
+사용법은 replaceScene() 메소드와 비슷하다.
+
+CreditScene.cpp
+	void CreditScene::changeScene(Ref* sender)
+	{
+			Director::getInstance()->pushScene(CreditScene::createScene());
+	}
+
+혹은
+
+	void CreditScene::changeScene(Ref* sender)
+	{
+			Director::getInstance()->popScene();
+	}
+
