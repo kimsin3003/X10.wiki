@@ -18,13 +18,13 @@ To: **현재 위치에서** 3초 동안 (100,100)만큼 '150'높이로 '10번' �
 BezierBy BezierTo    
 매개변수: 시간, 베지어 인스턴스  
 사용:  
-1. 베지어 인스턴스 생성 및 멤버 설정
+1. 베지어 인스턴스 생성 및 멤버 설정  
 ccBezierConfig bezierConfig;  
 bezierConfig.controlPoint_1 = Point(200, 250);  
 bezierConfig.controlPoint_2 = Point(400, 150);  
 bezierConfig.endPosition = Point(450, 50);  
-   
-2. BezierBy(To) 액션에 매개변수 전달    
+
+2. BezierBy(To) 액션에 매개변수 전달  
 auto action = BezierBy(To)::create(3.0, bezierConfig);  
 
 기능: 3초 동안 베지어 곡선을 그리며 베지어 인스턴스의 endPosition으로 이동한다.  
