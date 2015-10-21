@@ -46,6 +46,13 @@ addChild(Node* child, int localZorder, int tag)
 tag는 부모에 붙어있는 자식에 특정 번호를 매기는 것이다. getChildByTag()메소드를 통해 부모에서 해당되는 자식의 객체를 받을 수도 있다.  
 
 
+###cocos2d 기본 메소드
+setScale(): 개채 확대,축소. float를 받으며, 1이상이면 확대, 1 이하이면 축소.
+setRotation(), setRotationX(), setRotationY() : +값은 시계방향으로 회전. -값은 반시계방향 회전.
+setFlippedX(), setFlippedY(): 반전 설정.
+setOpacity(): 투명도 설정. (0~255)
+serVisible(): 화면 출력 여부 설정. bool값을 받는다.
+
 ##3. 텍스트 출력
 
 ##4. 메뉴 버튼 생성
