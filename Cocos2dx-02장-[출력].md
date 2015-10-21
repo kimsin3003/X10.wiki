@@ -90,4 +90,34 @@ auto label = Label::createWithBMFont("bitmapFontChinese.fnt", "Hello World", Tex
 ```  
 
 ##4. 메뉴 버튼 생성
+```c++
+bool HelloWorld::init()
+{
+	if(!Layer::init())
+	{
+		return false;
+	}
+	auto item_1 = MenuItemImage::create("btn-play-normal.png", "btn-play-selected.png", CC_CALLBACK_1(HelloWorld::menuCallback, this));
+	auto item_2 = MenuItemImage::create("btn-hiscores-normal.png", "btn-play-selected.png", CC_CALLBACK_1(HelloWorld::menuCallback, this));
+	auto item_3 = MenuItemImage::create("btn-about-normal.png", "btn-play-selected.png", CC_CALLBACK_1(HelloWorld::menuCallback, this));
 
+	auto menu = Menu::create(item_1, item_2, item_3, NULL);
+	menu->alignItemsVertically();
+	this->addChild(menu);
+	
+	return true;
+}
+
+void HelloWorld::menuCallback(Ref *sender)
+{
+	CCLOG("menuCallback");
+}
+```
+
+메뉴 아이템
+1. MenuItemFont:가장 간단히 사용할 수 있는 메뉴 아이템.  
+메뉴로 사용 할 텍스트를 직접 입력해서 간단하게 메뉴 아이템을 만들 수 있다.  
+2. MenuItemLabel: MenuItemFontdhk 와 거의 동일하며, 다른점은 MenuItemFont는 아이템의 내용을 바로 입력하는 반면, MenuItemLabel은 텍스트를  Label로 만들어서 메뉴 아이템을 만든다. 그래서 폰트의 크기나 생상 등을 지정할 수 있다.  
+3. MenuItemImage: 이미지로 메뉴 아이템을 만드는 것으로 평소 이미지와 선택시 이미지를 따로 지정할 수 있다. 또한 비활성화 상태의 이미지도 지정가능하다.
+4. MenuItemSprite: 이미지가 아닌 Sprite로 만든다는 것이 MenuItemImage와 다르며, 그래서 Sprite의 메소드를 사용해 크기, 알파값 등의 변경이 가능.
+5. MenuItemToggle: 이미 생성한 아이템으로 Toggle아이템을 만든다.
