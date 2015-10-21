@@ -70,6 +70,7 @@ TintBy/TintTo : 지정된 시간 동안 지정한 RGB 값으로 색상을 변경
 사용: auto action = TintBy(To)::create(3.0, 255, 0, 0);  
  
 ##3. 응용 액션 <br>  
+
 1.시퀀스 액션(Sequence Action) : 2개 이상의 액션을 순차적으로 실행한다.   
 auto sequence_action = Sequence::create(act0, act1, act2, NULL);  
 \* 마지막에는 액션의 끝을 알리기 위해 NULL을 전달해야 한다.  
