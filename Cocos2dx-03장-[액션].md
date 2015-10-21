@@ -72,14 +72,13 @@ TintBy/TintTo : 지정된 시간 동안 지정한 RGB 값으로 색상을 변경
 ##3. 응용 액션 <br>  
 
 
+  1.시퀀스 액션(Sequence Action) : 2개 이상의 액션을 순차적으로 실행한다.   
+  auto sequence_action = Sequence::create(act0, act1, act2, NULL);  
+  \* 마지막에는 액션의 끝을 알리기 위해 NULL을 전달해야 한다.
+
 2. 스폰 액션(Spawn Action) : 동시에 2개 이상의 액션을 실행한다.  
 auto spawn_action = Spawn::create(act0, act1, NULL);  
 \* 마찬가지로 NULL을 전달해야 한다.
-
-
-1.시퀀스 액션(Sequence Action) : 2개 이상의 액션을 순차적으로 실행한다.   
-auto sequence_action = Sequence::create(act0, act1, act2, NULL);  
-\* 마지막에는 액션의 끝을 알리기 위해 NULL을 전달해야 한다.
 
 3. 리버스 액션(Reverse Action) : 실행했던 액션을 반대로 실행시킨다.  
 auto action = MoveBy::create(3.0, Point(100, 100));  
