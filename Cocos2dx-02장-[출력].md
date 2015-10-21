@@ -34,17 +34,18 @@ Sprite::create("Icon57.png", Rect(0,0,30,30))와 같이 쓰면,
 이미지를 지정한 크기만큼만 출력되게 할 수도 있다.
 
 ###create로 객체 생성하기
-new로 객체를 생성하면 메모리를 직접 관리해줘야하지만, create로 생성하면 cocos내부에서 관리해주기 때문에 같은 객체를 참조하는 횟수를 체크해서 0이되면 자동으로 제거 된다.(스마트포인터)
+new로 객체를 생성하면 메모리를 직접 관리해줘야하지만,  
+create로 생성하면 cocos내부에서 관리해주기 때문에 같은 객체를 참조하는 횟수를 체크해서 0이되면 자동으로 제거 된다.(스마트포인터)
 이는 코코스가 제공하는 대부분의 클래스에 동일하게 적용된다.
 
 
 ###addChild
-addChild함수에는 
-addChild(Node* child)
-addChild(Node* child, int localZorder)
-addChild(Node* child, int localZorder, int tag) 
-세가지가 있으며, localZorder는 작을 수록 먼저 그려지게 되는데, 음수이면 부모보다 먼저, 양수이면 부모보다 후에 그려진다.
-tag는 부모에 붙어있는 자식에 특정 번호를 매기는 것이다. getChildByTag()메소드를 통해 부모에서 해당되는 자식의 객체를 받을 수도 있다.
+addChild함수에는  
+addChild(Node* child)  
+addChild(Node* child, int localZorder)  
+addChild(Node* child, int localZorder, int tag)  
+세가지가 있으며, localZorder는 작을 수록 먼저 그려지게 되는데, 음수이면 부모보다 먼저, 양수이면 부모보다 후에 그려진다.  
+tag는 부모에 붙어있는 자식에 특정 번호를 매기는 것이다. getChildByTag()메소드를 통해 부모에서 해당되는 자식의 객체를 받을 수도 있다.  
 
 
 ##3. 텍스트 출력
