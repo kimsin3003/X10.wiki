@@ -114,7 +114,7 @@ void HelloWorld::menuCallback(Ref *sender)
 }
 ```
 
-메뉴 아이템
+###메뉴 아이템
 1. MenuItemFont:가장 간단히 사용할 수 있는 메뉴 아이템.  
 메뉴로 사용 할 텍스트를 직접 입력해서 간단하게 메뉴 아이템을 만들 수 있다.   
 2. MenuItemLabel: MenuItemFontdhk 와 거의 동일하며, 다른점은 MenuItemFont는 아이템의 내용을 바로 입력하는 반면, MenuItemLabel은 텍스트를  Label로 만들어서 메뉴 아이템을 만든다. 그래서 폰트의 크기나 생상 등을 지정할 수 있다.  
