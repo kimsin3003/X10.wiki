@@ -22,8 +22,8 @@ BezierBy BezierTo
 ccBezierConfig bezierConfig;  
 bezierConfig.controlPoint_1 = Point(200, 250);  
 bezierConfig.controlPoint_2 = Point(400, 150);  
-bezierConfig.endPosition = Point(450, 50);      
-
+bezierConfig.endPosition = Point(450, 50);  
+  
 2. BezierBy(To) 액션에 매개변수 전달    
 auto action = BezierBy(To)::create(3.0, bezierConfig);  
   
@@ -63,6 +63,9 @@ FadeTo : 지정된 시간 동안 지정한 투명도로 변경해준다. (ex aut
 -색상  
 TintBy/TintTo : 지정된 시간 동안 지정한 RGB 값으로 색상을 변경한다.  
 사용: auto action = TintBy(To)::create(3.0, 255, 0, 0);  
+  
+-위치  
+Place: 지정한 위치로 옮긴다. (setPosition()과 기능은 동일하지만 sequence action과 연계 가능하다.
+사용: auto action = Place::create(Point(200,200));  
 
-Place
 ##3. 응용 액션 <br>  
