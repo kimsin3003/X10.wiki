@@ -23,10 +23,10 @@ ccBezierConfig bezierConfig;
 bezierConfig.controlPoint_1 = Point(200, 250);  
 bezierConfig.controlPoint_2 = Point(400, 150);  
 bezierConfig.endPosition = Point(450, 50);  
-  
+   
 2. BezierBy(To) 액션에 매개변수 전달    
 auto action = BezierBy(To)::create(3.0, bezierConfig);  
-  
+
 기능: 3초 동안 베지어 곡선을 그리며 베지어 인스턴스의 endPosition으로 이동한다.  
 
 Place: 지정한 위치로 옮긴다. (setPosition()과 기능은 동일하지만 sequence action과 연계 가능하다.
