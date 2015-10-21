@@ -17,13 +17,13 @@ cocos2d에서 이미지를 출력하려면 Sprite이미지 객체를 만들어�
 ```c++
 bool HelloWorld::init()  
 {
-if(!Layer::int())
+ if(!Layer::int())
 {
-return false;
+ return false;
 }
 suto spr = Strprite::create(
-create("Icon57.png");
-Icon57,png
+ create("Icon57.png");
+ Icon57,png
 }
 ```
   
