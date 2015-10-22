@@ -3,6 +3,8 @@
 1. containsPoint() 사용: 주체가 되는 객체 -> containsPoint( Point 객체 )  
 2. intersectsRect() 사용: 주체가 되는 객체 -> intersectsRect( Rect 객체 )  
   
-두 메소드 모두 충돌하면 true를 충돌하지 않으면 false를 반환한다.  
+두 메소드 모두 충돌하면 true를 충돌하지 않으면 false를 반환한다.   
+
+spr->getBoundingBox()로 스프라이트의 영역을 Rect에 저장한다.   
 
 ##2. 키보드 입력 
