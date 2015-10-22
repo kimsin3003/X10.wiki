@@ -5,6 +5,7 @@
   
 두 메소드 모두 충돌하면 true를 충돌하지 않으면 false를 반환한다.   
 
-spr->getBoundingBox()로 스프라이트의 영역을 Rect에 저장한다.   
+spr->getBoundingBox()로 스프라이트의 영역을 참조한다.  
+(사용: Rect rect = spr->getBoundingBox() )   
 
 ##2. 키보드 입력 
