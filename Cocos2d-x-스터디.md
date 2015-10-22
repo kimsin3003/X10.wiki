@@ -1,0 +1,1 @@
+[asdf](https://github.com/kimsin3003/X10/wiki/Cocos2dx-02%EC%9E%A5-%5B%EC%B6%9C%EB%A0%A5%5D)
