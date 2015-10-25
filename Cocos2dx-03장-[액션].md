@@ -39,6 +39,7 @@ ScaleBy ScaleTo
 사용: auto action = ScaleBy(To)::create(3.0, 2.0);  
 By: **현재 크기에서** 3초 동안 크기가 2배로 된다.  
 To: **현재 크기에 상관없이** 3초 동안 크기가 2배로 된다.  
+(Paul : 요 부분이 이해가 안갑니다... 현재 크기에 상관없다는게???)  
    
 ##-회전  
 rotateBy rotateTo  
