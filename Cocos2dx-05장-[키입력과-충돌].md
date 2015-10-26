@@ -30,3 +30,31 @@ Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.
 
 이렇게 해놓고 각각의 콜백 함수를 구현하면 됩니다.  
 cocos2d::EventKeyboard::KeyCode 이 값으로 어떤 키가 눌렸는지 정보를 전달받게 됩니다. 
+
+	void CKeypadLayer::onKeyPressed(EventKeyboard::KeyCode keyCode, Event* event)
+	{
+		//이런 식으로 키 값에 따라 처리를 하면 된다
+		int nIndex = 0;
+		switch (keyCode)
+		{
+		case EventKeyboard::KeyCode::KEY_S:
+			nIndex = 0;
+			break;
+		case EventKeyboard::KeyCode::KEY_D:
+			nIndex = 1;
+			break;
+		case EventKeyboard::KeyCode::KEY_F:
+			nIndex = 2;
+			break;
+		case EventKeyboard::KeyCode::KEY_J:
+			nIndex = 3;
+			break;
+		case EventKeyboard::KeyCode::KEY_K:
+			nIndex = 4;
+			break;
+		case EventKeyboard::KeyCode::KEY_L:
+			nIndex = 5;
+			break;
+		}
+	}
+
