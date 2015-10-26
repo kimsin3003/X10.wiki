@@ -45,3 +45,4 @@ cocos2d::EventKeyboard::KeyCode 이 값으로 어떤 키가 눌렸는지 정보�
 onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다.   
 
 내가 내는 문제 : 포트리스처럼 스페이스바를 누르면 게이지가 차오르는 사각형을 만들어 봅시다.  
+  
