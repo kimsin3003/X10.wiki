@@ -16,8 +16,7 @@ Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.
 
 ###키보드 입력
 헤더:  
-	`
+`
 	virtual void onKeyPressed(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
 	virtual void onKeyReleased(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
 `  
- 
