@@ -29,4 +29,4 @@ Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.
 	_eventDispatcher->addEventListenerWithSceneGraphPriority(keylistener, this);
 
 이렇게 해놓고 각각의 콜백 함수를 구현하면 됩니다.  
-
+cocos2d::EventKeyboard::KeyCode 이 값으로 어떤 키가 눌렸는지 정보를 전달받게 됩니다. 
