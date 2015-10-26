@@ -22,42 +22,25 @@ Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.
   
 본문에는 :
 
- 
- 	auto keylistener = EventListenerKeyboard::create();
-	keylistener->onKeyPressed = CC_CALLBACK_2(CKeypadLayer::onKeyPressed, this);
-	keylistener->onKeyReleased = CC_CALLBACK_2(CKeypadLayer::onKeyReleased, this);
-	_eventDispatcher->addEventListenerWithSceneGraphPriority(keylistener, this);
-
-이렇게 해놓고 각각의 콜백 함수를 구현하면 됩니다.  
-cocos2d::EventKeyboard::KeyCode 이 값으로 어떤 키가 눌렸는지 정보를 전달받게 됩니다. 
-
-	void CKeypadLayer::onKeyPressed(EventKeyboard::KeyCode keyCode, Event* event)
+	// creating a keyboard event listener
+	auto listener = EventListenerKeyboard::create();
+	listener->onKeyPressed = CC_CALLBACK_2(KeyboardTest::onKeyPressed, this);
+	listener->onKeyReleased = CC_CALLBACK_2(KeyboardTest::onKeyReleased, this);
+	_eventDispatcher->addEventListenerWithSceneGraphPriority(listener, this);
+  
+이렇게 해놓고 각각의 콜백 함수를 구현하면 됩니다.   
+cocos2d::EventKeyboard::KeyCode 이 값으로 어떤 키가 눌렸는지 정보를 전달받게 됩니다.  
+  
+	// Implementation of the keyboard event callback function prototype
+	void KeyboardTest::onKeyPressed(EventKeyboard::KeyCode keyCode, Event* event)
 	{
-		//이런 식으로 키 값에 따라 처리를 하면 된다
-		int nIndex = 0;
-		switch (keyCode)
-		{
-		case EventKeyboard::KeyCode::KEY_S:
-			nIndex = 0;
-			break;
-		case EventKeyboard::KeyCode::KEY_D:
-			nIndex = 1;
-			break;
-		case EventKeyboard::KeyCode::KEY_F:
-			nIndex = 2;
-			break;
-		case EventKeyboard::KeyCode::KEY_J:
-			nIndex = 3;
-			break;
-		case EventKeyboard::KeyCode::KEY_K:
-			nIndex = 4;
-			break;
-		case EventKeyboard::KeyCode::KEY_L:
-			nIndex = 5;
-			break;
-		}
+		log("Key with keycode %d pressed", keyCode);
 	}
-
+	void KeyboardTest::onKeyReleased(EventKeyboard::KeyCode keyCode, Event* event)
+	{
+		log("Key with keycode %d released", keyCode);
+	}
+  
 따로 키를 길게 누르는 것을 감지하는 명령어는 없기 때문에,  
 onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다.   
 
