@@ -48,7 +48,7 @@ onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다
   
 ###마우스 입력
 
-마우스 이벤트 역시 해당 클래스에서 만들어 주시면 됩니다.  
+마우스 이벤트도 EventListenerMouse 클래스를 이용해 만들어 주시면 됩니다.  
 콜백으로 해당 함수 불러오시면 됩니다.   
 
 	_mouseListener = EventListenerMouse::create();
