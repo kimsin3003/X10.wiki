@@ -129,3 +129,4 @@ CallFuncN : CC_CALLBACK_1()에 호출할 메소드, 타깃, 메소드의 매개�
 auto action = CAllFuncN::create(CC_CALLBACK_1(HelloWorld::setCallFunc, this, (void*)"Hello World!"));    
   
 ## CALL_BACK_X 는 매개변수로 Ref형 자료만 받을 수 있다. 
+  
