@@ -72,7 +72,7 @@ Dircector::getIntance()->replaceScene(<전환할 Scene>);
 예제  
 [CreditScene.h]
 
-	class CreditScene : publicj LayerColor
+	class CreditScene : public LayerColor
 	{
 	public:
 		static Scene* createScene();
