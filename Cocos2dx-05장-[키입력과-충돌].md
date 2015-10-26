@@ -19,3 +19,14 @@ Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.
 
 	virtual void onKeyPressed(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
 	virtual void onKeyReleased(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
+  
+본문에는 :
+
+ 
+ 	auto keylistener = EventListenerKeyboard::create();
+	keylistener->onKeyPressed = CC_CALLBACK_2(CKeypadLayer::onKeyPressed, this);
+	keylistener->onKeyReleased = CC_CALLBACK_2(CKeypadLayer::onKeyReleased, this);
+	_eventDispatcher->addEventListenerWithSceneGraphPriority(keylistener, this);
+
+이렇게 해놓고 각각의 콜백 함수를 구현하면 됩니다.  
+
