@@ -65,5 +65,5 @@ onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다
 		EventMouse* e = (EventMouse*)event;
 		string str = "Mouse Down detected, Key: ";
 		str += tostr(e->getMouseButton());
-		// ...
+		log(str);
 	}
