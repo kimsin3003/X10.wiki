@@ -12,4 +12,6 @@ spr->getBoundingBox()로 스프라이트의 영역을 참조한다.
 ##2. 키보드 입력 & 마우스 입력
 [링크참고](http://jwvg0425.tistory.com/7)  
 개요: init 함수에 이벤트 리스너를 선언하고 해당 이벤트가 발생하면 수행할 함수를 정의한다.  
-Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.
+Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.  
+
+###키보드 입력
