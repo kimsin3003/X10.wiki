@@ -49,7 +49,6 @@ void KeyboardTest::onKeyReleased(EventKeyboard::KeyCode keyCode, Event* event)
 따로 키를 길게 누르는 것을 감지하는 명령어는 없기 때문에,  
 onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다.   
 
-내가 내는 문제 : 포트리스처럼 스페이스바를 누르면 게이지가 차오르는 사각형을 만들어 봅시다.  
   
 ###마우스 입력
 
@@ -76,3 +75,4 @@ void MouseTest::onMouseDown(Event *event)
 }
 ```
   
+내가 내는 문제 : 마우스로 클릭을 하면 생겨났다가 없어지는 (누를때 생기고 뗄때 없어지는) 네모를 만듭시다. 
