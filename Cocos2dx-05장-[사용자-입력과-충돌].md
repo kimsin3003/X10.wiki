@@ -22,13 +22,15 @@ virtual void onKeyReleased(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Eve
 ```
    
 본문에는 :
-
-	// creating a keyboard event listener
-	auto listener = EventListenerKeyboard::create();
-	listener->onKeyPressed = CC_CALLBACK_2(KeyboardTest::onKeyPressed, this);
-	listener->onKeyReleased = CC_CALLBACK_2(KeyboardTest::onKeyReleased, this);
-	_eventDispatcher->addEventListenerWithSceneGraphPriority(listener, this);
   
+```c++
+// creating a keyboard event listener
+auto listener = EventListenerKeyboard::create();
+listener->onKeyPressed = CC_CALLBACK_2(KeyboardTest::onKeyPressed, this);
+listener->onKeyReleased = CC_CALLBACK_2(KeyboardTest::onKeyReleased, this);
+_eventDispatcher->addEventListenerWithSceneGraphPriority(listener, this);
+```
+    
 이렇게 해놓고 각각의 콜백 함수를 구현하면 됩니다.   
 cocos2d::EventKeyboard::KeyCode 이 값으로 어떤 키가 눌렸는지 정보를 전달받게 됩니다.  
   
