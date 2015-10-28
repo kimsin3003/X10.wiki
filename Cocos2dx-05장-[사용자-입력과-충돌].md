@@ -44,7 +44,7 @@ void KeyboardTest::onKeyReleased(EventKeyboard::KeyCode keyCode, Event* event)
 {
 	log("Key with keycode %d released", keyCode);
 }
-'''
+```
   
 따로 키를 길게 누르는 것을 감지하는 명령어는 없기 때문에,  
 onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다.   
