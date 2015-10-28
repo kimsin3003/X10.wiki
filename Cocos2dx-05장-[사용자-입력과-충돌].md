@@ -16,10 +16,11 @@ Tip: CC_CALL_BACK 메크로 기능을 먼저 공부한다.
 
 ###키보드 입력
 헤더:  
-
-	virtual void onKeyPressed(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
-	virtual void onKeyReleased(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
-  
+```c++
+virtual void onKeyPressed(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
+virtual void onKeyReleased(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
+```
+   
 본문에는 :
 
 	// creating a keyboard event listener
@@ -52,12 +53,12 @@ onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다
 콜백으로 해당 함수 불러오시면 됩니다.   
 
 ```C++
-	_mouseListener = EventListenerMouse::create();
-	_mouseListener->onMouseMove = CC_CALLBACK_1(MouseTest::onMouseMove, this);
-	_mouseListener->onMouseUp = CC_CALLBACK_1(MouseTest::onMouseUp, this);
-	_mouseListener->onMouseDown = CC_CALLBACK_1(MouseTest::onMouseDown, this);
-	_mouseListener->onMouseScroll = CC_CALLBACK_1(MouseTest::onMouseScroll, this);
-	_eventDispatcher->addEventListenerWithSceneGraphPriority(_mouseListener, this);
+_mouseListener = EventListenerMouse::create();
+_mouseListener->onMouseMove = CC_CALLBACK_1(MouseTest::onMouseMove, this);
+_mouseListener->onMouseUp = CC_CALLBACK_1(MouseTest::onMouseUp, this);
+_mouseListener->onMouseDown = CC_CALLBACK_1(MouseTest::onMouseDown, this);
+_mouseListener->onMouseScroll = CC_CALLBACK_1(MouseTest::onMouseScroll, this);
+_eventDispatcher->addEventListenerWithSceneGraphPriority(_mouseListener, this);
 ```
 해당 함수에서는 이벤트를 마우스이벤트로 형변환 해서 사용하면 됩니다. 
 
