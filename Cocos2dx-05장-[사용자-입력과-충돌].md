@@ -34,15 +34,17 @@ _eventDispatcher->addEventListenerWithSceneGraphPriority(listener, this);
 이렇게 해놓고 각각의 콜백 함수를 구현하면 됩니다.   
 cocos2d::EventKeyboard::KeyCode 이 값으로 어떤 키가 눌렸는지 정보를 전달받게 됩니다.  
   
-	// Implementation of the keyboard event callback function prototype
-	void KeyboardTest::onKeyPressed(EventKeyboard::KeyCode keyCode, Event* event)
-	{
-		log("Key with keycode %d pressed", keyCode);
-	}
-	void KeyboardTest::onKeyReleased(EventKeyboard::KeyCode keyCode, Event* event)
-	{
-		log("Key with keycode %d released", keyCode);
-	}
+```c++
+// Implementation of the keyboard event callback function prototype
+void KeyboardTest::onKeyPressed(EventKeyboard::KeyCode keyCode, Event* event)
+{
+	log("Key with keycode %d pressed", keyCode);
+}
+void KeyboardTest::onKeyReleased(EventKeyboard::KeyCode keyCode, Event* event)
+{
+	log("Key with keycode %d released", keyCode);
+}
+'''
   
 따로 키를 길게 누르는 것을 감지하는 명령어는 없기 때문에,  
 onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다.   
