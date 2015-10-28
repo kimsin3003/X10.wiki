@@ -70,7 +70,7 @@ this.addChild(label);
 내장된 ttf가 아닌 외부 ttf파일을 사용하고 싶을 때 사용.  
 해당 ttf파일을 Resources폴더에 추가한 뒤 사용하면 된다.  
 ```c++
-auto label = Label::createWithSystemFont("Hello World", "nanumgothic.ttf",34);
+auto label = Label::createWithTTF("Hello World", "nanumgothic.ttf",34);
 label.setPosition(Point(240,160));
 this.addChild(label);
 ```
