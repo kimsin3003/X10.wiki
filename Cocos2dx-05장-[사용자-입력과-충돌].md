@@ -51,13 +51,14 @@ onKeyPressed 와 onKeyReleased 를 적절히 활용해서 구현해야 합니다
 마우스 이벤트도 EventListenerMouse 클래스를 이용해 만들어 주시면 됩니다.  
 콜백으로 해당 함수 불러오시면 됩니다.   
 
+```C++
 	_mouseListener = EventListenerMouse::create();
 	_mouseListener->onMouseMove = CC_CALLBACK_1(MouseTest::onMouseMove, this);
 	_mouseListener->onMouseUp = CC_CALLBACK_1(MouseTest::onMouseUp, this);
 	_mouseListener->onMouseDown = CC_CALLBACK_1(MouseTest::onMouseDown, this);
 	_mouseListener->onMouseScroll = CC_CALLBACK_1(MouseTest::onMouseScroll, this);
 	_eventDispatcher->addEventListenerWithSceneGraphPriority(_mouseListener, this);
-
+```
 해당 함수에서는 이벤트를 마우스이벤트로 형변환 해서 사용하면 됩니다. 
 
 	void MouseTest::onMouseDown(Event *event)
