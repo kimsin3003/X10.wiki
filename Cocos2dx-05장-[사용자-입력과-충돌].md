@@ -75,4 +75,4 @@ void MouseTest::onMouseDown(Event *event)
 }
 ```
   
-내가 내는 문제 : 마우스로 클릭을 하면 생겨났다가 없어지는 (누를때 생기고 뗄때 없어지는) 네모를 만듭시다. 
+    
