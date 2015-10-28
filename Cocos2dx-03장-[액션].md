@@ -91,7 +91,7 @@ auto delay_action = DelayTime::create(3.0);
 유한반복(Repeat)액션/무한반복(RepeatForever)액션 : 지정된 액션을 지정된 횟수만큼 반복한다.   
 auto action = MoveBy(3.0, Point(300, 300));  
 auto finite_repeat_action = Repeat::create(action, 3);  
-auto forever_repeat_action = ForeverRepeat::create(action);  
+auto forever_repeat_action = RepeatForever::create(action);  
    
 이즈 액션(Ease Action) : 특정한 가속도를 주어서 실행한다.    
 
