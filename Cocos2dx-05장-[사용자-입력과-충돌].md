@@ -66,10 +66,13 @@ _eventDispatcher->addEventListenerWithSceneGraphPriority(_mouseListener, this);
 ```
 해당 함수에서는 이벤트를 마우스이벤트로 형변환 해서 사용하면 됩니다. 
 
-	void MouseTest::onMouseDown(Event *event)
-	{
-		EventMouse* e = (EventMouse*)event;
-		string str = "Mouse Down detected, Key: ";
-		str += tostr(e->getMouseButton());
-		log(str);
-	}
+```c++
+void MouseTest::onMouseDown(Event *event)
+{
+	EventMouse* e = (EventMouse*)event;
+	string str = "Mouse Down detected, Key: ";
+	str += tostr(e->getMouseButton());
+	log(str);
+}
+```
+  
