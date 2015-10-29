@@ -18,18 +18,29 @@
 
 생성을 할때 프레임을 우르르 지정해 줄수도 있지만, 보통은 일단 create()만 해놓고 프레임을 추가하는 방식을 많이 사용한다.   
 ```c++
-//Sprite 생성
+//animation 생성
 Animation *animation = Animation::create();
 animation->setDelayPerUnit(0.3);
 ```
   
-이후에 프레임을 추가한다.   
-
+이후에 프레임을 추가한다.  
 ```c++
 addSpriteFrameWithFileName(const char *pszFileName)
-//프레임으로 추가할 이미지의 파일이름을 입력합니다.
-
+//프레임으로 추가할 이미지의 파일이름을 입력하는 함수.
+```
+  
+```c++
 addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
 //프레임으로 추가할 스프라이트프레임을 입력합니다.
 ```
   
+```c++
+Animate *animate = Animate::create(animation);
+
+//... //프레임 추가하는 곳 (해보고 수정할께요)
+
+RepeatForever *action = RepeatForever::create(animate); //액션을 만들어서
+spr->runAction(action); //스프라이트(spr)에 추가
+```
+  
+### 3. 애니매이션 실행
