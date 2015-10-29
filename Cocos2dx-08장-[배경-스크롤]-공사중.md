@@ -18,4 +18,5 @@ auto action_0 = MoveBy::create("bg1.png", Rect(0,0,480,320));
 auto action_1 = Place::create(Point::ZERO);
 auto action2 = Sequence::create(action_0, action_1, NULL);
 bgLayer->runAction(action_3);
+}
 ```
