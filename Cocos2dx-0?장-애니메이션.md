@@ -24,4 +24,12 @@ animation->setDelayPerUnit(0.3);
 ```
   
 이후에 프레임을 추가한다.   
+
+```c++
+addSpriteFrameWithFileName(const char *pszFileName)
+//프레임으로 추가할 이미지의 파일이름을 입력합니다.
+
+addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
+//프레임으로 추가할 스프라이트프레임을 입력합니다.
+```
   
