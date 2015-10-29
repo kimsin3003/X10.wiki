@@ -37,8 +37,26 @@ addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
 ```c++
 Animate *animate = Animate::create(animation);
 
-//... //프레임 추가하는 곳 (해보고 수정할께요)
-
+Vector<SpriteFrame*> animFrames;
+animFrames.reserve(12);
+animFrames.pushBack(SpriteFrame::create("Blue_Front1.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Front2.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Front3.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Left1.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Left2.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Left3.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Back1.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Back2.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Back3.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Right1.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Right2.png", Rect(0,0,65,81)));
+animFrames.pushBack(SpriteFrame::create("Blue_Right3.png", Rect(0,0,65,81)));
+// create the animation out of the frames
+Animation* animation = Animation::createWithSpriteFrames(animFrames, 0.1f);
+Animate* animate = Animate::create(animation);
+// run it and repeat it forever
+mySprite->runAction(RepeatForever::create(animate));
+  
 RepeatForever *action = RepeatForever::create(animate); //액션을 만들어서
 spr->runAction(action); //스프라이트(spr)에 실행
 ```
