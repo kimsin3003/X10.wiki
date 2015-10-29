@@ -40,7 +40,7 @@ Animate *animate = Animate::create(animation);
 //... //프레임 추가하는 곳 (해보고 수정할께요)
 
 RepeatForever *action = RepeatForever::create(animate); //액션을 만들어서
-spr->runAction(action); //스프라이트(spr)에 추가
+spr->runAction(action); //스프라이트(spr)에 실행
 ```
-  
-### 3. 애니매이션 실행
+
+실행까지 이렇게 하면 됩니다. 
