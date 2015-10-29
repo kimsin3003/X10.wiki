@@ -12,11 +12,11 @@ ex) void func(float delta)
 응용사용: 세번째 매개변수 - 반복 횟수 네번째 매개변수 - 처음 대기 시간    
   
 ## schedule update  
-사용: init에 this->scheduleUpdate(); & update() 함수 구현
+사용: init에 this->scheduleUpdate(); & update() 함수 구현  
 의미: 등록하면 update() 메서드를 호출한다. 그래서 scheduleUpdate()를 사용하면 꼭 update()를 구현해야 한다. 시간 간격을 따로 지정하지 않기 때문에 메인 애니메이션 시간 간격으로 호출한다. 
   
 ## schedule once  
-사용: this->scheduleOnce( schedule_selector(NAME_SPACE::METHOD_NAME), DELTA_TIME );  
+사용: this->scheduleOnce( schedule_selector(NAME_SPACE::METHOD_NAME), DELTA_TIME );    
 의미: 전달한 시간만큼 대기한 후에 전달한 메서드를 한번만 호출한다.  
   
 ## uncschedule  
