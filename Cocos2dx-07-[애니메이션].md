@@ -37,6 +37,7 @@ addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
 ```c++
 Animate *animate = Animate::create(animation);
 
+//애니매이션 프레임 추가
 Vector<SpriteFrame*> animFrames;
 animFrames.reserve(12);
 animFrames.pushBack(SpriteFrame::create("Blue_Front1.png", Rect(0,0,65,81)));
