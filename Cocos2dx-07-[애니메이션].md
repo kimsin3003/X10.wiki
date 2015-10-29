@@ -52,12 +52,12 @@ animFrames.pushBack(SpriteFrame::create("Blue_Back3.png", Rect(0,0,65,81)));
 animFrames.pushBack(SpriteFrame::create("Blue_Right1.png", Rect(0,0,65,81)));
 animFrames.pushBack(SpriteFrame::create("Blue_Right2.png", Rect(0,0,65,81)));
 animFrames.pushBack(SpriteFrame::create("Blue_Right3.png", Rect(0,0,65,81)));
-// create the animation out of the frames
+
+// create the animation out of the frameㄴ
 Animation* animation = Animation::createWithSpriteFrames(animFrames, 0.1f);
 Animate* animate = Animate::create(animation);
+
 // run it and repeat it forever
-mySprite->runAction(RepeatForever::create(animate));
-  
 RepeatForever *action = RepeatForever::create(animate); //액션을 만들어서
 spr->runAction(action); //스프라이트(spr)에 실행
 ```
