@@ -51,7 +51,7 @@ const int AniCharWidth = 32; //캐릭터 크기
 
 auto aniSprite = Sprite::create(); //빈 스프라이트 하나 선언.
 aniSprite->setPosition(100, 100);
-this->addChild(aniSprite);
+this->addChild(aniSprite); //여기는 layer내부입니다. 
 
 //프레임 벡터 만들기. 여기에 프레임을 다 집어 넣으시면 됩니다. 
 Vector<SpriteFrame*> animFrames;
