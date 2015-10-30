@@ -20,10 +20,9 @@
 ```c++
 //animation 생성
 Animation *animation = Animation::create();
-animation->setDelayPerUnit(0.3);
-```
-  
-이후에 프레임을 추가한다.  
+```  
+이후에 프레임을 추가하면 된다.  
+함수    
 ```c++
 addSpriteFrameWithFileName(const char *pszFileName)
 //프레임으로 추가할 이미지의 파일이름을 입력하는 함수.
@@ -34,30 +33,33 @@ addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
 //프레임으로 추가할 스프라이트프레임을 입력합니다.
 ```
   
+
+아니면 아래 예제처럼 프레임을 모은 벡터를 선언할 수도 있다. 그냥 이거보고하셈.
 ```c++
-//애니매이션 프레임 추가
-Vector<SpriteFrame*> animFrames;
-animFrames.reserve(12);
-animFrames.pushBack(SpriteFrame::create("Blue_Front1.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Front2.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Front3.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Left1.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Left2.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Left3.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Back1.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Back2.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Back3.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Right1.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Right2.png", Rect(0,0,65,81)));
-animFrames.pushBack(SpriteFrame::create("Blue_Right3.png", Rect(0,0,65,81)));
+auto aniSprite = Sprite::create();
+	aniSprite->setPosition(100, 100);
+	this->addChild(aniSprite);
 
-// create the animation out of the frameㄴ
-Animation* animation = Animation::createWithSpriteFrames(animFrames, 0.1f);
-Animate* animate = Animate::create(animation);
 
-// run it and repeat it forever
-RepeatForever *action = RepeatForever::create(animate); //액션을 만들어서
-spr->runAction(action); //스프라이트(spr)에 실행
+	//애니매이션 프레임 추가
+	Vector<SpriteFrame*> animFrames;
+	const int frameCut = 3;//사용된 프레임 개수
+	const int AniCharheight = 70;
+	const int AniCharWidth = 32;
+
+	animFrames.reserve(frameCut);
+	for (int i = 0; i < frameCut; i++)
+		animFrames.pushBack(SpriteFrame::create("res/animSprite2.png", Rect(AniCharWidth * i*3, AniCharheight, AniCharWidth, AniCharheight)));
+
+
+	// create the animation out of the frameㄴ
+	Animation* animation = Animation::createWithSpriteFrames(animFrames, 0.1f);
+	Animate* animate = Animate::create(animation);
+
+	// run it and repeat it forever
+	RepeatForever *aniAction = RepeatForever::create(animate); //액션을 만들어서
+	aniSprite->runAction(aniAction); //스프라이트(spr)에 실행
+
 ```
 
 실행까지 이렇게 하면 됩니다. 
