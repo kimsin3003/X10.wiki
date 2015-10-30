@@ -35,8 +35,6 @@ addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
 ```
   
 ```c++
-Animate *animate = Animate::create(animation);
-
 //애니매이션 프레임 추가
 Vector<SpriteFrame*> animFrames;
 animFrames.reserve(12);
