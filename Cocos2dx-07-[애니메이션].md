@@ -44,19 +44,22 @@ Animation * Animation::createWithFrames(Vector<SpriteFrame*> );
 
 아래는 저의 예제입니당.
 ```c++
-auto aniSprite = Sprite::create();
+//설정값
+const int frameCut = 3; //사용될 프레임 개수
+const int AniCharheight = 70; //캐릭터 크기
+const int AniCharWidth = 32; //캐릭터 크기
+
+auto aniSprite = Sprite::create(); //빈 스프라이트 하나 선언.
 aniSprite->setPosition(100, 100);
 this->addChild(aniSprite);
 
-//애니매이션 프레임 추가
+//프레임 벡터 만들기. 여기에 프레임을 다 집어 넣으시면 됩니다. 
 Vector<SpriteFrame*> animFrames;
-const int frameCut = 3;//사용된 프레임 개수
-const int AniCharheight = 70;
-const int AniCharWidth = 32;
 
 animFrames.reserve(frameCut);
 for (int i = 0; i < frameCut; i++)
 	animFrames.pushBack(SpriteFrame::create("res/animSprite2.png", Rect(AniCharWidth * i*3, AniCharheight, AniCharWidth, AniCharheight)));
+	//같은 파일에 여러개의 이미지를 그려놓고, 위치만 바꾸어서 잘라 생성하는 방법입니다. 
 
 // create the animation out of the frame
 Animation* animation = Animation::createWithSpriteFrames(animFrames, 0.1f);
