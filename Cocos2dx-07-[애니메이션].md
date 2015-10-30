@@ -20,11 +20,9 @@
 2. Animate 라는 액션으로 바꾼다. 
 
 생성을 할때 프레임을 우르르 지정해 줄수도 있지만, 보통은 일단 create()만 해놓고 프레임을 추가하는 방식을 많이 사용한다.   
-아니면 벡터에 모아서 사용해도 된다. 
 ```c++
 //animation 생성
 Animation * Animation::create();  //그냥 생성
-Animation * Animation::createWithFrames(Vector<SpriteFrame*> ); //cocos Vector를 이용해 생성
 ```  
 이후에 프레임을 추가하면 된다.  
 함수    
@@ -37,9 +35,14 @@ addSpriteFrameWithFileName(const char *pszFileName)
 addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
 //프레임으로 추가할 스프라이트프레임을 입력합니다.
 ```
+
+아니면 벡터에 먼저 모아놓고 프레임벡터를 이용해서 생성해도 된다.  
+```c++
+Animation * Animation::createWithFrames(Vector<SpriteFrame*> ); //cocos Vector를 이용해 생성
+```
   
 
-아니면 아래 예제처럼 프레임을 모은 벡터를 선언할 수도 있다. 그냥 이거보고하셈.
+아래는 저의 예제입니당.
 ```c++
 auto aniSprite = Sprite::create();
 aniSprite->setPosition(100, 100);
