@@ -16,10 +16,15 @@
 
 ### 2 애니매이션 생성
 
+1. Animation을 만들고(Frame 설정),
+2. Animate 라는 액션으로 바꾼다. 
+
 생성을 할때 프레임을 우르르 지정해 줄수도 있지만, 보통은 일단 create()만 해놓고 프레임을 추가하는 방식을 많이 사용한다.   
+아니면 벡터에 모아서 사용해도 된다. 
 ```c++
 //animation 생성
-Animation *animation = Animation::create();
+Animation * Animation::create();  //그냥 생성
+Animation * Animation::createWithFrames(Vector<SpriteFrame*> ); //cocos Vector를 이용해 생성
 ```  
 이후에 프레임을 추가하면 된다.  
 함수    
@@ -37,28 +42,26 @@ addSpriteFrame(cocos2d::CCSpriteFrame *pFrame)
 아니면 아래 예제처럼 프레임을 모은 벡터를 선언할 수도 있다. 그냥 이거보고하셈.
 ```c++
 auto aniSprite = Sprite::create();
-	aniSprite->setPosition(100, 100);
-	this->addChild(aniSprite);
+aniSprite->setPosition(100, 100);
+this->addChild(aniSprite);
 
+//애니매이션 프레임 추가
+Vector<SpriteFrame*> animFrames;
+const int frameCut = 3;//사용된 프레임 개수
+const int AniCharheight = 70;
+const int AniCharWidth = 32;
 
-	//애니매이션 프레임 추가
-	Vector<SpriteFrame*> animFrames;
-	const int frameCut = 3;//사용된 프레임 개수
-	const int AniCharheight = 70;
-	const int AniCharWidth = 32;
+animFrames.reserve(frameCut);
+for (int i = 0; i < frameCut; i++)
+	animFrames.pushBack(SpriteFrame::create("res/animSprite2.png", Rect(AniCharWidth * i*3, AniCharheight, AniCharWidth, AniCharheight)));
 
-	animFrames.reserve(frameCut);
-	for (int i = 0; i < frameCut; i++)
-		animFrames.pushBack(SpriteFrame::create("res/animSprite2.png", Rect(AniCharWidth * i*3, AniCharheight, AniCharWidth, AniCharheight)));
+// create the animation out of the frame
+Animation* animation = Animation::createWithSpriteFrames(animFrames, 0.1f);
+Animate* animate = Animate::create(animation);
 
-
-	// create the animation out of the frame
-	Animation* animation = Animation::createWithSpriteFrames(animFrames, 0.1f);
-	Animate* animate = Animate::create(animation);
-
-	// run it and repeat it forever
-	RepeatForever *aniAction = RepeatForever::create(animate); //액션을 만들어서
-	aniSprite->runAction(aniAction); //스프라이트(spr)에 실행
+// run it and repeat it forever
+RepeatForever *aniAction = RepeatForever::create(animate); //액션을 만들어서
+aniSprite->runAction(aniAction); //스프라이트(spr)에 실행
 
 ```
 
