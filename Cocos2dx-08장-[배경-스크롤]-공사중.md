@@ -13,7 +13,7 @@ void HelloWorld::initBG()
     auto action_0 = MoveBy::create(10.0, Rect(-2000, 0));
     auto action_1 = Place::create(Point::ZERO);
     auto action_2 = Sequence::create(action_0, action_1, NULL);
-    auto action_3 = RepeatForever::create(2);
+    auto action_3 = RepeatForever::create(action_2);
     bgLayer->runAction(action_3);
 }
 ```
