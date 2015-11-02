@@ -60,5 +60,6 @@
   
 ## 학습내용
 [스터디 계획](https://github.com/kimsin3003/X10/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B3%84%ED%9A%8D)  
-STL
+STL  
 Effective c++  
+cocos2d-x
