@@ -1,6 +1,6 @@
 #Manager  
 Game Manager : 충돌 체크  
-Bullet Manager : 탄환 관리
+Bullet Manager : 탄환 관리  
 Target Manger : 타깃 관리
   
 #Base Game Object  
