@@ -1,5 +1,5 @@
 #Manager  
-Game Manager : 충돌 체크  
+Game Manager : 충돌 체크, 각 객체들의 상태에 따른 메소드 호출  
 Bullet Manager : 탄환 관리  
 Target Manger : 타깃 관리
   
