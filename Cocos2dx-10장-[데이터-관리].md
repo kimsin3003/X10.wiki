@@ -44,4 +44,12 @@ UserDefault::getInstance()->getBoolForKey(const char *pKey, bool defaultValue);
 //이렇게 지정하면, 키값에 해당하는 데이터가 없다면, 뒤의 디폴트를 생성하고 불러옴. 
 ```
   
+### 파일로 저장
+```c++
+UserDefault::getInstance()->flush();
+//현재 UserDefault 정보를 Xml파일로 저장한다.
+```
+이 함수를 불러오지 않으면 메모리에만 남아있다가, 프로그램 종료시 삭제됨.  
+따라서, 최고기록을 남기려던가, 여러 기록을 영구히 저장하고 싶다면, 종료전에 반드시 flush!  
+
 간단하죠?
