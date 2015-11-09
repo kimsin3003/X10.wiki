@@ -16,4 +16,20 @@ void pushBack( Sprite* obj ); //벡터에 원소 추가
 void eraseObject( Sprite* obj ); //벡터에서 obj 원소 삭제
 bool contains( Sprite* obj ); //벡터에 obj 원소가 있는지 확인
 ```
+  
+## 2. UserDefault  
+데이터 저장소. iOS에서 제공하는 것과 이름이 같음.  
+웹브라우저의 쿠키처럼 문자열로 된 Key값으로 value를 저장할 수 있음.  
 
+```c++
+UserDefault::getInstance() //이런식으로 인스턴스를 가져와 사용한다. 
+UserDefault::getInstance()->setBoolForKey(const char *pKey, bool value) 
+//value로 bool 값을 저장함.  
+UserDefault::getInstance()->setDoubleForKey(const char *pKey, double value)
+//value로 double 값을 저장함.  
+UserDefault::getInstance()->setFloatForKey(...) //이하 매개변수 생략
+ //value로 float 값을 저장함.  
+UserDefault::getInstance()->setIntergerForKey(...)
+ //value로 int 값을 저장함.  
+UserDefault::getInstance()->setStringForKey(...)
+ //value로 string 값을 저장함.  
