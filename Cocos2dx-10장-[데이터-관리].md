@@ -8,8 +8,7 @@ cocos2d 내부클래스만 담을 수 있다.
 
 ### API  
 ```c++
-
-//예시를 위해 Sprite* 를 저장하는 벡터...
+//예시를 위해 Sprite* 를 저장하는 벡터 예제코드입니다. 
 Vector<Sprite*> sprites; //벡터 선언.
 void clear(); // 벡터를 비운다.
 void pushBack( Sprite* obj ); //벡터에 원소 추가
@@ -21,6 +20,7 @@ bool contains( Sprite* obj ); //벡터에 obj 원소가 있는지 확인
 데이터 저장소. iOS에서 제공하는 것과 이름이 같음.  
 웹브라우저의 쿠키처럼 문자열로 된 Key값으로 value를 저장할 수 있음.  
 
+### 저장 API
 ```c++
 UserDefault::getInstance() //이런식으로 인스턴스를 가져와 사용한다. 
 UserDefault::getInstance()->setBoolForKey(const char *pKey, bool value) 
@@ -33,3 +33,15 @@ UserDefault::getInstance()->setIntergerForKey(...)
  //value로 int 값을 저장함.  
 UserDefault::getInstance()->setStringForKey(...)
  //value로 string 값을 저장함.  
+```
+### 로드 API  
+```c++
+UserDefault::getInstance()->getBoolForKey(const char *pKey);  //bool값 저장되있는것 불러옴.
+UserDefault::getInstance()->getDoubleForKey(const char *pKey); //double값 저장되어있는것 불러옴.
+//...이하 생략 ...//
+
+UserDefault::getInstance()->getBoolForKey(const char *pKey, bool defaultValue);
+//이렇게 지정하면, 키값에 해당하는 데이터가 없다면, 뒤의 디폴트를 생성하고 불러옴. 
+```
+  
+간단하죠?
