@@ -75,4 +75,41 @@ void MouseTest::onMouseDown(Event *event)
 }
 ```
   
+
+###터치 입력
+```c++
+void HelloWorld::onEnter(){
+    //...
+     
+    auto listener = EventListenerTouchOneByOne::create();
+ 
+    // 핸들링된 터치 이벤트를 터치 이벤트 array에서 지우겠다는 의미이다.
+     listener->setSwallowTouches(true);
+ 
+     listener->onTouchBegan = CC_CALLBACK_2(HelloWorld::onTouchBegan, this);
+     listener->onTouchMoved = CC_CALLBACK_2(HelloWorld::onTouchMoved, this);
+     listener->onTouchCancelled = CC_CALLBACK_2(HelloWorld::onTouchCancelled, this);
+     listener->onTouchEnded = CC_CALLBACK_2(HelloWorld::onTouchEnded, this);
+ 
+    // 터치리스너의 우선순위를 (노드가) 화면에 그려진 순서대로 한다.
+     _eventDispatcher->addEventListenerWithSceneGraphPriority(listener, this);
+ 
+    //...
+ 
+}
+ 
+bool HelloWorld::onTouchBegan(Touch* touch, Event* unused_event){
+ 
+    Point location = touch->getLocation();
+    //.....
+    return true;
+ 
+}
+ 
+void HelloWorld::onTouchMoved(Touch* touch, Event* unused_event){}
+ 
+void HelloWorld::onTouchCancelled(Touch* touch, Event* unused_event){}
+ 
+void HelloWorld::onTouchEnded(Touch* touch, Event* unused_event){}
+```
     
