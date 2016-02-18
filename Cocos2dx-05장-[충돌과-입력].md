@@ -96,8 +96,10 @@ void HelloWorld::onEnter(){
  
     //...
  
-}
- 
+}  
+
+//콜백함수들은 마우스 이벤트와 달리 Touch매개변수도 가져야한다.
+//마우스 이벤트와 달리 onTouchBegan함수만 반드시 bool을 반환해야한다.
 bool HelloWorld::onTouchBegan(Touch* touch, Event* unused_event){
  
     Point location = touch->getLocation();
