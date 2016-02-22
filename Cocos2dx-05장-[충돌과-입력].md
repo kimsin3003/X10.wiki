@@ -8,6 +8,9 @@
 
 spr->getBoundingBox()로 스프라이트의 영역을 참조한다.  
 (사용: Rect rect = spr->getBoundingBox() )   
+  
+안드로이드에서는 intersetsRect가 안된다. 직접 만들어써야함.
+
 
 ##2. 키보드 입력 & 마우스 입력
 [링크참고](http://jwvg0425.tistory.com/7)  
