@@ -5,6 +5,8 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
   
 NDK version : android-ndk-r10e x64 버전  
   
+apach ant : 1.9.6  
+  
 SDK Manager version : revision 24.4.1  
 SDK package list :  
 ![SDK list](http://i.imgur.com/yD7v4EC.png)
