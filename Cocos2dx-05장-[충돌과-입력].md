@@ -105,7 +105,7 @@ void HelloWorld::onEnter(){
 //마우스 이벤트와 달리 onTouchBegan함수만 반드시 bool을 반환해야한다.
 bool HelloWorld::onTouchBegan(Touch* touch, Event* unused_event){
  
-    Point location = touch->getLocation();
+    Point location = touch->getLocation(); // getLocationInView는 터치모드에서 기준좌표가 바뀌므로 쓰지않는다.
     //.....
     return true;
  
