@@ -5,6 +5,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
   
 NDK version : android-ndk-r10e x64 버전  
   
+이전버전 다운로드 링크 : http://pnsurez.blogspot.kr/2015/07/download-android-ndk-tools.html  
 apach ant : 1.9.6  
   
 SDK Manager version : revision 24.4.1  
